@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NammaGuru</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone">Phone Number</string>
+    <string name="village">Village / Street</string>
+    <string name="role">Role</string>
+    <string name="student">Student</string>
+    <string name="tutor">Tutor (Guru)</string>
+    <string name="admin">Admin</string>
+    <string name="search_guru">Search Guru</string>
+    <string name="skills">Skills</string>
+    <string name="free_hours">Free Hours</string>
+    <string name="bio">About</string>
+    <string name="class_calendar">Class Calendar</string>
+    <string name="wall_of_fame">Wall of Fame</string>
+    <string name="chat">Chat</string>
+    <string name="my_profile">My Profile</string>
+    <string name="my_classes">My Classes</string>
+    <string name="appreciation">Appreciation</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="users">Users</string>
+    <string name="logout">Logout</string>
+    <string name="samudaya_bhavana">Samudaya Bhavana</string>
+    <string name="gyaan_daan">Gyaan Daan - Knowledge Sharing</string>
+</resources>

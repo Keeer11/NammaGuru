@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ನಮ್ಮ ಗುರು</string>
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="register">ನೋಂದಣಿ</string>
+    <string name="username">ಬಳಕೆದಾರ ಹೆಸರು</string>
+    <string name="password">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="full_name">ಪೂರ್ಣ ಹೆಸರು</string>
+    <string name="phone">ಫೋನ್ ನಂಬರ್</string>
+    <string name="village">ಹಳ್ಳಿ / ಬೀದಿ</string>
+    <string name="role">ಪಾತ್ರ</string>
+    <string name="student">ವಿದ್ಯಾರ್ಥಿ</string>
+    <string name="tutor">ಗುರು (ಶಿಕ್ಷಕ)</string>
+    <string name="admin">ನಿರ್ವಾಹಕ</string>
+    <string name="search_guru">ಗುರುವನ್ನು ಹುಡುಕಿ</string>
+    <string name="skills">ಕೌಶಲ್ಯಗಳು</string>
+    <string name="free_hours">ಲಭ್ಯ ಸಮಯ</string>
+    <string name="bio">ಪರಿಚಯ</string>
+    <string name="class_calendar">ತರಗತಿ ಕ್ಯಾಲೆಂಡರ್</string>
+    <string name="wall_of_fame">ಕೀರ್ತಿ ಗೋಡೆ</string>
+    <string name="chat">ಚಾಟ್</string>
+    <string name="my_profile">ನನ್ನ ಪ್ರೊಫೈಲ್</string>
+    <string name="my_classes">ನನ್ನ ತರಗತಿಗಳು</string>
+    <string name="appreciation">ಮೆಚ್ಚುಗೆ</string>
+    <string name="dashboard">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="users">ಬಳಕೆದಾರರು</string>
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="samudaya_bhavana">ಸಮುದಾಯ ಭವನ</string>
+    <string name="gyaan_daan">ಜ್ಞಾನ ದಾನ - ಜ್ಞಾನ ಹಂಚಿಕೆ</string>
+</resources>
